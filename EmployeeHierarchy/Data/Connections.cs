@@ -1,7 +1,7 @@
 ﻿using Microsoft.Data.SqlClient;
 using System.Data;
 
-namespace TaskEmployyes.Data
+namespace EmployeeHierarchy.Data
 {
     public class Connections(IConfiguration config)
     {

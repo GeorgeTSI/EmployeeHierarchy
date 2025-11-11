@@ -1,6 +1,0 @@
-@TaskEmployyes_HostAddress = http://localhost:5277
-
-GET {{TaskEmployyes_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###

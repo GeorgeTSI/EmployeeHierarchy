@@ -1,8 +1,7 @@
 ﻿using Dapper;
 using System.Data;
-using System.Data.Common;
 
-namespace TaskEmployyes.Data
+namespace EmployeeHierarchy.Data
 {
     public class DapperActions
     {

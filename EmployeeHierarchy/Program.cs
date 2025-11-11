@@ -1,5 +1,5 @@
-using TaskEmployyes.Data;
-using TaskEmployyes.Repositories;
+using EmployeeHierarchy.Data;
+using EmployeeHierarchy.Repositories;
 
 var builder = WebApplication.CreateBuilder(args);
 

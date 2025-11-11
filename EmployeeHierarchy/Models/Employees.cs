@@ -1,4 +1,4 @@
-﻿namespace TaskEmployyes.Models
+﻿namespace EmployeeHierarchy.Models
 {
     public class Employees
     {

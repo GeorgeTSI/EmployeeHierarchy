@@ -1,4 +1,4 @@
-﻿namespace TaskEmployyes.DTOs
+﻿namespace EmployeeHierarchy.DTOs
 {
     public class EmployeeDto
     {

@@ -1,8 +1,8 @@
 ﻿using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using TaskEmployyes.Repositories;
+using EmployeeHierarchy.Repositories;
 
-namespace TaskEmployyes.Controllers
+namespace EmployeeHierarchy.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

@@ -1,8 +1,8 @@
-﻿using TaskEmployyes.Data;
-using TaskEmployyes.DTOs;
-using TaskEmployyes.Models;
+﻿using EmployeeHierarchy.Models;
+using EmployeeHierarchy.Data;
+using EmployeeHierarchy.DTOs;
 
-namespace TaskEmployyes.Repositories
+namespace EmployeeHierarchy.Repositories
 {
     public class EmployeeRepository(DapperActions dapper, Connections connections)
     {
